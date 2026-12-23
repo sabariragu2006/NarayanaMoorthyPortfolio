@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Paths are relative to this folder, which is the project's base directory.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Serve the app for client-side routes such as /projects on direct load or refresh.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
